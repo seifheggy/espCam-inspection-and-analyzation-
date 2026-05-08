@@ -25,9 +25,8 @@ Password: 12345678
 
 ### 2.Run: Execute the Python script:
 
-    ```bash
     inspection.py
-
+    
 Operate: * A window will open showing the live camera feed.
 Place a workpiece under the camera until the yellow YOLO targeting box appears.
 Press c to capture and analyze the workpiece. Read the AI's instructions in your terminal.
