@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="Segoe UI, Arial, sans-serif">
+<rect width="800" height="640" fill="#f3f4f6"/><rect width="800" height="600" fill="#8d949e"/>
+<rect width="800" height="34" fill="#000"/><text x="12" y="23" font-size="17" fill="#22dd44">Press 'c' to crop workpiece &amp; analyze locally</text>
+<g transform="rotate(-6 400 330)"><rect x="250" y="235" width="300" height="190" rx="6" fill="#c9ced6" stroke="#5b626d" stroke-width="3"/><circle cx="310" cy="290" r="17" fill="#3c424b"/><circle cx="490" cy="290" r="17" fill="#3c424b"/><circle cx="310" cy="370" r="17" fill="#3c424b"/></g>
+<rect x="228" y="200" width="344" height="260" fill="none" stroke="#ffee00" stroke-width="5"/><text x="230" y="190" font-size="20" font-weight="600" fill="#ffee00">TARGET WORKPIECE</text>
+<text x="400" y="626" font-size="17" fill="#374151" text-anchor="middle">Illustration of the live window (not a real capture)</text></svg>
