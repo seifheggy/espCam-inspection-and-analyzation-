@@ -12,7 +12,7 @@ It was written as the "eyes" of a 6-axis robot arm: the AI is asked what the par
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
   A[ESP32-CAM<br/>800 x 600 photos] -->|its own Wi-Fi| B[inspection.py<br/>on the PC]
   B --> C[YOLO11s<br/>finds objects]
   C -->|largest box, or the<br/>centre if none| D[Crop when you press C]
